@@ -66,6 +66,9 @@ tailored upgrade strategies. We look forward to hearing from you!
 
 ## Cluster Scheduler Related Blog-Posts of HPC-Gridware
 
+- [Open Cluster Scheduler and Gridware Cluster Scheduler 9.1.8: Live Cluster State in Qontrol, TLS with OpenSSL 4, and Memory Limits That Mean What They Say](https://hpc-gridware.com/open-cluster-scheduler-and-gridware-cluster-scheduler-9-1-8-live-cluster-state-in-qontrol-tls-with-openssl-4-and-memory-limits-that-mean-what-they-say/)
+- [Test-Time Compute Orchestration: Applying Business Policies to AI Agents](https://hpc-gridware.com/test-time-compute-orchestration-applying-business-policies-to-ai-agents/)
+- [Open Cluster Scheduler and Gridware Cluster Scheduler 9.1.7: Slurm Compatibility Out of the Box, Hosts That Join on Their Own, and Configuration Snapshots in Qontrol](https://hpc-gridware.com/open-cluster-scheduler-and-gridware-cluster-scheduler-9-1-7-slurm-compatibility-out-of-the-box-hosts-that-join-on-their-own-and-configuration-snapshots-in-qontrol/)
 - [Gridware Cluster Scheduler 9.1.6: Smarter GPU Selection, Enterprise Login for Qontrol, and a Quickstart for Agents](https://hpc-gridware.com/gridware-cluster-scheduler-9-1-6-smarter-gpu-selection-enterprise-login-for-qontrol-and-a-quickstart-for-agents/)
 - [Open Cluster Scheduler and Gridware Cluster Scheduler 9.1.5: Device Isolation for Accelerators, Multi-Cluster Qontrol, and Scalable Per-Job Telemetry](https://hpc-gridware.com/open-cluster-scheduler-and-gridware-cluster-scheduler-9-1-5-device-isolation-for-accelerators-multi-cluster-qontrol-and-scalable-per-job-telemetry/)
 - [Open Cluster Scheduler and Gridware Cluster Scheduler 9.1.3: PostgreSQL Spooling, a Smoother Qontrol, and Sharper Reliability](https://hpc-gridware.com/open-cluster-scheduler-and-gridware-cluster-scheduler-9-1-3-postgresql-spooling-a-smoother-qontrol-and-sharper-reliability/)
