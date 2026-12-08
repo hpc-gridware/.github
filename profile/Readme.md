@@ -30,6 +30,7 @@ Additional repositories are:
 - [Go API wrapper](https://github.com/hpc-gridware/go-clusterscheduler)
 - [Java DRMAA](https://github.com/hpc-gridware/drmaa-java)
 - [Quick install for testing in VMs and containers](https://github.com/hpc-gridware/quickinstall)
+- [Go JSV - Job Submission Verifier](https://github.com/dgruber/jsv)
 
 ## Choosing the Code Base
 
