@@ -31,6 +31,7 @@ Additional repositories are:
 - [Java DRMAA](https://github.com/hpc-gridware/drmaa-java)
 - [Quick install for testing in VMs and containers](https://github.com/hpc-gridware/quickinstall)
 - [Go JSV - Job Submission Verifier](https://github.com/dgruber/jsv)
+- [Go DRMAA](https://github.com/dgruber/drmaa)
 
 ## Choosing the Code Base
 
